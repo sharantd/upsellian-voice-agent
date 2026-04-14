@@ -1,0 +1,63 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e5e7eb;
+  background: #111827;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.controls,
+.text-box {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+button,
+select,
+input {
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+input {
+  flex: 1;
+}
+
+.transcript {
+  min-height: 260px;
+  border: 1px solid #374151;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #0b1220;
+  overflow: auto;
+}
+
+.line {
+  margin: 0.4rem 0;
+}
+
+.user {
+  color: #93c5fd;
+}
+
+.assistant {
+  color: #86efac;
+}
+
+.partial {
+  opacity: 0.75;
+  font-style: italic;
+}
