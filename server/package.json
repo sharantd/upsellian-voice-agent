@@ -1,0 +1,16 @@
+{
+  "name": "voice-agent-server",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development node --watch src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "vosk": "^0.3.39",
+    "ws": "^8.18.0"
+  }
+}

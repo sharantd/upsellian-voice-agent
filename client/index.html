@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Local Real-Time Voice Agent</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Local Real-Time Voice Agent</h1>
+      <div class="controls">
+        <button id="connectBtn">Connect</button>
+        <button id="micBtn" disabled>Start Mic</button>
+        <label>
+          Mode
+          <select id="modeSelect" disabled>
+            <option value="voice">Voice</option>
+            <option value="text">Text</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="text-box">
+        <input id="textInput" placeholder="Type a message in text mode..." disabled />
+        <button id="sendBtn" disabled>Send</button>
+      </div>
+
+      <p id="status">Disconnected</p>
+      <section id="transcript" class="transcript"></section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

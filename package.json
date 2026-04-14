@@ -1,0 +1,13 @@
+{
+  "name": "upsellian-voice-agent",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "npm --workspace server run dev",
+    "start": "npm --workspace server run start"
+  }
+}
